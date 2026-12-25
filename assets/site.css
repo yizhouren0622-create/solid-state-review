@@ -312,3 +312,31 @@ html:not([data-lang]) .bilingual > .zh {
   .reveal-body p { orphans: 2; widows: 2; }
   .reveal-body .math-display + .math-display { break-before: avoid; }
 }
+
+.review .section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15em 1em;
+  font-size: 0.9rem;
+  margin: 0.3em 0 1em;
+}
+.review .section-links a, .review .reading a { text-underline-offset: 0.2em; }
+.review .reading {
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-top: 1.3em;
+  padding-top: 0.6em;
+  border-top: 1px solid var(--line);
+  break-inside: avoid;
+}
+.review .reading a { float: right; margin-left: 1em; }
+.review .math-display + .math-display { break-before: avoid; }
+.review .table-scroll:focus-visible { outline: 2px solid var(--accent); }
+@media print {
+  .review .section-links, .review .reading a { display: none; }
+  .review .table-scroll { overflow: visible; }
+  .review .table-scroll table { min-width: 0; }
+  .review .reading { break-before: avoid; }
+  .review p { orphans: 2; widows: 2; }
+  .review .soft { break-inside: avoid; }
+}
