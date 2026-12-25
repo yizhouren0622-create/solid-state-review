@@ -10,7 +10,7 @@
       if (lang === "zh" || lang === "en" || lang === "both") document.documentElement.dataset.lang = lang;
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="assets/site.css?v=20261225">
+  <link rel="stylesheet" href="assets/site.css?v=20261225b">
 </head>
 <body>
 <header class="site-top" id="siteTop">
@@ -27,11 +27,11 @@
     </nav>
   </div>
 </header>
-<main class="page">
+<main class="page" id="exercises">
   <article class="sheet">
     <h1>第四章习题</h1>
     <p class="muted">来源：习题 PDF《固体物理学 第四章习题》，1 页，5 题。原卷没有标分值。第 3 题图从原页裁出，方便对照。</p>
-    <div class="note">参考答案可在下面切换为中英双语、中文或英语。双语时英文在前。第 5 题的中文按提供的解答转录。专名成对：Schottky 肖特基，Frenkel 弗伦克尔，edge dislocation 刃位错，screw dislocation 螺位错，mixed dislocation 混合位错，Burgers vector 伯氏矢量。</div>
+    <div class="note">第 5 题保留原有中文解答，另补课件中的分类和影响机制。　每题末尾列出课件、敬超等《固体物理学》和阎守胜《固体物理基础》（第三版）的 PDF 页码，从各文件第一页算起。</div>
     <div class="lang-switch" role="group" aria-label="解答语言">
       <span>解答语言</span>
       <button type="button" data-lang-choice="both" aria-pressed="true">中英双语</button>
@@ -47,8 +47,21 @@
     <section class="question" id="q1">
       <h3><span class="tag f">填空</span> 1</h3>
       <p>位错线和滑移矢量相垂直的位错叫做（　　），位错线与滑移矢量相平行的位错叫做（　　）。</p>
+      <details class="reveal"><summary>提示</summary><div class="reveal-body"><p>比较伯格斯矢量与位错线的夹角。</p></div></details>
       <details class="reveal"><summary>参考答案</summary><div class="reveal-body">
-<div class="bilingual"><div class="en"><p class="lang-label">English</p><p><strong>Edge dislocation; screw dislocation.</strong></p><p>For an edge dislocation the slides say that the dislocation line is perpendicular to the slip direction and that there is an extra half-plane of atoms. For a screw dislocation the line is parallel to the slip direction, and the slip vector lies in the slip plane. That slip vector is the Burgers vector.</p><p>Source: the Chapter 4 PDF pages “刃型位错” and “滑移引起的螺型位错”.</p></div><div class="zh"><p class="lang-label">中文</p><p><strong>刃位错（刃型位错）；螺位错（螺型位错）。</strong></p><p>课件对刃型位错写的特点是：位错线与滑移方向垂直，并多出一层半原子面。对螺型位错写的特点是：位错线与滑移方向平行，滑移矢量也在滑移面里。这里的滑移矢量就是伯氏矢量。</p><p>依据：第四章 PDF 中「刃型位错」「滑移引起的螺型位错」两页。</p></div></div>
+<div class="bilingual">
+          <div class="en" lang="en"><p class="lang-label">English</p>
+          <p><strong>Edge dislocation, then screw dislocation.</strong> Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">t</mi></mrow></math></span> be the local tangent to the dislocation line and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">b</mi></mrow></math></span> the Burgers vector, the slip vector in the question.</p>
+          <p>An extra half-plane ends on an edge dislocation, where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">b</mi><mo>&#x000B7;</mo><mi mathvariant="bold">t</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math></span>. Atomic planes wind around a screw dislocation, where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">b</mi></mrow></math></span> is parallel or antiparallel to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">t</mi></mrow></math></span>.</p>
+          <p>A dislocation with both components is mixed. Use the slip vector for this test. The line itself may move in a different direction.</p>
+          </div>
+          <div class="zh" lang="zh-CN"><p class="lang-label">中文</p>
+          <p><strong>刃型位错、螺型位错。</strong> 取位错线的局部切向为 <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">t</mi></mrow></math></span>，题中的滑移矢量为伯格斯矢量 <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">b</mi></mrow></math></span>。</p>
+          <p>刃型位错的额外半原子面终止在位错线上，<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">b</mi><mo>&#x000B7;</mo><mi mathvariant="bold">t</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math></span>。螺型位错周围的原子面形成螺旋台阶，<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">b</mi></mrow></math></span> 与 <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="bold">t</mi></mrow></math></span> 平行或反平行。</p>
+          <p>若 b 同时有平行和垂直于位错线的分量，就是混合型。判断时比较 b 与位错线，别把位错线本身的移动方向当作 b。</p>
+          </div>
+        </div>
+        <p class="cap">课件第四章第 36–44 页 · 敬超等第 114–115、121 页 · 阎守胜第 222–223 页。　<a href="review.html#ch4">回看知识点</a></p>
       </div></details>
     </section>
 
@@ -57,7 +70,17 @@
       <p>晶体中的肖特基缺陷、弗伦克尔缺陷是晶体中最典型的热缺陷，二者同属于（　　）。</p>
       <details class="reveal"><summary>提示</summary><div class="reveal-body"><p>题干已经称它们为热缺陷。空里要填的是按几何尺度的那一类，看缺陷涉及的是一个点、一条线，还是一个面。</p></div></details>
       <details class="reveal"><summary>参考答案</summary><div class="reveal-body">
-<div class="bilingual"><div class="en"><p class="lang-label">English</p><p><strong>Point defects.</strong></p><p>The slides classify defects by size as point defects, line defects and planar defects. A Schottky defect is an atom that leaves its site for the surface, leaving a vacancy inside. A Frenkel defect is an atom that moves into an interstitial site and leaves a vacancy. Both extend over one or a few atoms, so both are point defects, and both can be produced by thermal fluctuation.</p><p>Source: the classification page at the start of the Chapter 4 PDF, and the pages that define Schottky and Frenkel defects.</p></div><div class="zh"><p class="lang-label">中文</p><p><strong>点缺陷。</strong></p><p>课件按几何尺度分成点缺陷、线缺陷和面缺陷。肖特基缺陷是原子离开格点后留在表面、晶体内部出现空位；弗伦克尔缺陷是原子进入间隙并留下空位。两者的尺度都是一个或几个原子，所以都是点缺陷，也都可以由热涨落产生。</p><p>依据：第四章 PDF 开头的分类页，以及肖特基、弗伦克尔的定义页。</p></div></div>
+<div class="bilingual">
+          <div class="en" lang="en"><p class="lang-label">English</p>
+          <p><strong>Point defects.</strong> “Thermal” identifies the origin. “Point” describes a disturbance localized in all three dimensions.</p>
+          <p>In the elemental crystal pictured in the slides, an atom moving to the surface leaves a Schottky vacancy. An atom moving to an interstitial position inside the crystal creates a Frenkel pair, one vacancy and one interstitial. The two defects can separate while each remains localized.</p>
+          </div>
+          <div class="zh" lang="zh-CN"><p class="lang-label">中文</p>
+          <p><strong>点缺陷。</strong> “热缺陷”说明形成原因，“点缺陷”说明受扰区域在三个方向上都很小。</p>
+          <p>按课件的单质晶体图像，肖特基缺陷由原子迁至表面、在内部留下空位形成。弗伦克尔缺陷由原子离开正常格点进入晶体内部的间隙形成，一次产生一个空位和一个填隙原子。两处可以分开，仍各是点缺陷。</p>
+          </div>
+        </div>
+        <p class="cap">课件第四章第 2、4、11–12 页 · 敬超等第 102–104 页 · 阎守胜第 206 页。　<a href="review.html#ch4">回看知识点</a></p>
       </div></details>
     </section>
 
@@ -71,10 +94,16 @@
       <details class="reveal"><summary>提示</summary><div class="reveal-body"><p>沿着每一行、每一列找缺失的格点，再找一个偏离正常行列的原子。两个特征要在同一幅图中出现。</p></div></details>
       <details class="reveal"><summary>参考答案</summary><div class="reveal-body">
         <div class="bilingual">
-          <div class="en" lang="en"><p class="lang-label">English</p><p><strong>A.</strong> Count from the upper left. The second site in row three is empty. A dot lies between rows two and three, between columns three and four. Together they form the vacancy–interstitial pair that defines a Frenkel defect.</p><p>The large central atom in B distorts the lattice but occupies a regular site. No vacancy–interstitial pair is visible there.</p></div>
-          <div class="zh"><p class="lang-label">中文</p><p><strong>选 A。</strong> 从左上角数，第三行第二列缺一个原子。再看第二、三行之间，第三、四列的间隙里多了一个原子。一个原子离开正常格点进入间隙，留下的空位和填隙原子组成一对弗伦克尔缺陷。</p><p>B 图中央的大原子占据正常格点，周围晶格发生畸变，图中看不到成对的空位和填隙原子。</p></div>
+          <div class="en" lang="en"><p class="lang-label">English</p>
+          <p><strong>A.</strong> Count from the upper left. The second site in row three is empty. A dot lies between rows two and three, between columns three and four. Together they form the vacancy–interstitial pair that defines a Frenkel defect.</p><p>The large central atom in B distorts the lattice but occupies a regular site. No vacancy–interstitial pair is visible there.</p>
+          <p><strong>Check the count.</strong> A has 5 × 5 lattice sites, 24 occupied sites and one interstitial, so the total remains 25. This matches the vacancy–interstitial pair in Fig. 3-1(b) of Jing et al.</p>
+          </div>
+          <div class="zh" lang="zh-CN"><p class="lang-label">中文</p>
+          <p><strong>选 A。</strong> 从左上角数，第三行第二列缺一个原子。再看第二、三行之间，第三、四列的间隙里多了一个原子。一个原子离开正常格点进入间隙，留下的空位和填隙原子组成一对弗伦克尔缺陷。</p><p>B 图中央的大原子占据正常格点，周围晶格发生畸变，图中看不到成对的空位和填隙原子。</p>
+          <p><strong>用原子总数复核。</strong> A 图原来有 5 × 5 个格点，24 个仍被占据，再加 1 个填隙原子，共 25 个。敬超等图 3-1(b) 也画出这种成对变化。</p>
+          </div>
         </div>
-        <p class="cap">第四章课件第 11 页的示意图用方框标出空位、箭头标出原子去向，可与 A 图逐点对照。</p>
+        <p class="cap">课件第四章第 11 页 · 敬超等第 103–104 页 · 阎守胜第 206 页。　<a href="review.html#ch4">回看知识点</a></p>
       </div></details>
     </section>
 
@@ -87,28 +116,51 @@
         <li>C. 晶界方向发生扭曲</li>
         <li>D. 电子自由度增加</li>
       </ol>
+      <details class="reveal"><summary>提示</summary><div class="reveal-body"><p>留意多出的一排原子在哪里终止。</p></div></details>
       <details class="reveal"><summary>参考答案</summary><div class="reveal-body">
-<div class="bilingual"><div class="en"><p class="lang-label">English</p><p><strong>A.</strong></p><p>An edge dislocation is a line defect: an extra half-plane sits at the boundary between the slipped and unslipped regions, and the dislocation line is perpendicular to the slip direction. B is a vacancy, a point defect. C describes a grain boundary, a planar defect. D is not a geometric feature of a dislocation.</p><p>Source: Chapter 4 PDF, “刃型位错与它的滑移过程”.</p></div><div class="zh"><p class="lang-label">中文</p><p><strong>A。</strong></p><p>刃位错是线缺陷：已滑移区和未滑移区的边界处多出半个原子面，位错线与滑移方向垂直。B 是点缺陷里的空位。C 描述的是晶界一类面缺陷。D 不是位错的几何特征。</p><p>依据：第四章 PDF「刃型位错与它的滑移过程」。</p></div></div>
+<div class="bilingual">
+          <div class="en" lang="en"><p class="lang-label">English</p>
+          <p><strong>A.</strong></p><p>An edge dislocation is a line defect: an extra half-plane sits at the boundary between the slipped and unslipped regions, and the dislocation line is perpendicular to the slip direction. B is a vacancy, a point defect. C describes a grain boundary, a planar defect. D is not a geometric feature of a dislocation.</p>
+          <p>Trace the atomic rows into the crystal. The extra half-plane terminates inside the crystal and its edge is the dislocation line. Viewed along the line, the cross-section shows its intersection with the page.</p>
+          </div>
+          <div class="zh" lang="zh-CN"><p class="lang-label">中文</p>
+          <p><strong>A。</strong></p><p>刃位错是线缺陷：已滑移区和未滑移区的边界处多出半个原子面，位错线与滑移方向垂直。B 是点缺陷里的空位。C 描述的是晶界一类面缺陷。D 不是位错的几何特征。</p>
+          <p>看图时沿原子列追踪到晶体内部。多出的半原子面在内部终止，它的边沿就是位错线。沿位错线看去，截面图上只能看到这条线与纸面的交点。</p>
+          </div>
+        </div>
+        <p class="cap">课件第四章第 36–39、45–47 页 · 敬超等第 114、121 页 · 阎守胜第 222–223、225 页。　<a href="review.html#ch4">回看知识点</a></p>
       </div></details>
     </section>
 
     <section class="question" id="q5">
       <h3><span class="tag s">简答</span> 5</h3>
       <p>什么是缺陷？简述点缺陷、线缺陷和面缺陷的类型及其影响。</p>
+      <details class="reveal"><summary>提示</summary><div class="reveal-body"><p>先按缺陷延伸的维数分类，再为每类列举一种缺陷和一个影响。</p></div></details>
       <details class="reveal"><summary>参考答案</summary><div class="reveal-body">
-<div class="bilingual"><div class="en"><p class="lang-label">English</p><p>A crystal defect is a region in a real crystal where the atomic arrangement departs from the ideal, complete, periodic lattice.</p>
+<div class="bilingual">
+          <div class="en" lang="en"><p class="lang-label">English</p>
+          <p>A crystal defect is a region in a real crystal where the atomic arrangement departs from the ideal, complete, periodic lattice.</p>
 <p>(1) Point defects. All three dimensions are very small, and the disturbance is confined to the neighborhood of individual lattice sites. Types: Schottky defects, Frenkel defects, interstitial atoms and impurity atoms. Effects: they distort the lattice, raise the rate of atomic diffusion, and change the resistivity and density; they are important for color, luminescence, diffusion and phase changes.</p>
 <p>(2) Line defects. These are one-dimensional: they extend a long way in one direction and are very small in the other two. The main example is the dislocation. Types: edge dislocations, screw dislocations and mixed dislocations. Effects: they determine plastic slip and deformation and affect the strength of the crystal; they have a large effect on yielding, work hardening and diffusion.</p>
-<p>(3) Planar defects. These are two-dimensional: they extend in two directions and are very thin in the third. Types: grain boundaries, subgrain boundaries, stacking faults, phase boundaries, surfaces, and so on. Effects: they block dislocation motion, so refining the grains can raise the strength; they are fast paths for atomic diffusion; they affect corrosion, phase changes and recrystallization.</p></div><div class="zh"><p class="lang-label">中文</p><p>晶体缺陷：实际晶体中，原子排列偏离理想完整周期性点阵结构的区域，称为晶体缺陷。</p>
+<p>(3) Planar defects. These are two-dimensional: they extend in two directions and are very thin in the third. Types: grain boundaries, subgrain boundaries, stacking faults, phase boundaries, surfaces, and so on. Effects: they block dislocation motion, so refining the grains can raise the strength; they are fast paths for atomic diffusion; they affect corrosion, phase changes and recrystallization.</p>
+          <p><strong>Additional examples.</strong> The three planar defects highlighted in class are stacking faults, twin boundaries and grain boundaries. A stacking fault interrupts the layer sequence. A twin boundary relates the two domains by a twin operation. A general grain boundary separates differently oriented grains.</p>
+          <p><strong>Mechanisms.</strong> Vacancies provide sites for neighboring atoms to jump into. Moving dislocations allow slip to proceed locally at lower stress. Grain boundaries can impede dislocations while providing faster diffusion paths. The effect depends on the defect and the mechanism.</p>
+          </div>
+          <div class="zh" lang="zh-CN"><p class="lang-label">中文</p>
+          <p>晶体缺陷：实际晶体中，原子排列偏离理想完整周期性点阵结构的区域，称为晶体缺陷。</p>
 <p>①点缺陷：三维尺度都很小，局限于个别格点附近。类型：肖特基缺陷、弗伦克尔缺陷、间隙原子、杂质原子。影响：造成晶格畸变；提高原子扩散速率；影响晶体的电阻率、密度；对晶体颜色、发光、扩散、相变有重要作用。</p>
 <p>②线缺陷：一维缺陷，在一个方向延伸很长，另外两个方向尺度很小，主要就是位错。类型：刃位错、螺位错、混合位错。影响：决定晶体塑性滑移、形变；影响晶体强度；对晶体的屈服、加工硬化、扩散都有很大影响。</p>
-<p>③面缺陷：二维缺陷，在两个方向上延伸，第三个方向很薄。类型：晶界、亚晶界、堆垛层错、相界、表面等。影响：阻碍位错运动，细化晶粒可以提高材料强度；是原子快速扩散通道；会影响材料的腐蚀、相变、再结晶行为。</p></div></div>
-<p class="cap en">The Chinese wording follows the supplied solution. Schottky and Frenkel stay paired with 肖特基 and 弗伦克尔; the dislocation names stay 刃位错, 螺位错 and 混合位错.</p><p class="cap zh">中文按提供的解答转录。英文是这段话的对应表述；Schottky、Frenkel 仍译作肖特基、弗伦克尔，位错类型用刃位错、螺位错、混合位错。</p>
-</div></details>
+<p>③面缺陷：二维缺陷，在两个方向上延伸，第三个方向很薄。类型：晶界、亚晶界、堆垛层错、相界、表面等。影响：阻碍位错运动，细化晶粒可以提高材料强度；是原子快速扩散通道；会影响材料的腐蚀、相变、再结晶行为。</p>
+          <p><strong>补充说明</strong>　课件列出的三种典型面缺陷为堆垛层错、孪晶界面和晶粒间界。层错改变密排面的堆垛顺序，孪晶界两侧具有孪晶取向关系，普通晶界分隔取向不同的晶粒。</p>
+          <p><strong>影响要结合机制。</strong> 空位为相邻原子提供可跳入的位置，促进空位扩散。位错移动使滑移逐段完成，降低整体滑移所需的应力。晶界会阻碍位错通过，同时也可能提供较快的扩散路径。不同缺陷对同一性质的影响不一定同向。</p>
+          </div>
+        </div>
+        <p class="cap">课件第四章第 2–4、11、32–47 页 · 敬超等第 102–105、113–115、121–124 页 · 阎守胜第 206、222–225 页。　<a href="review.html#ch4">回看知识点</a></p>
+      </div></details>
     </section>
   </article>
 </main>
-<footer class="site-footer">第 5 题已按提供的解答写入。看图题的选择仍是对照课件后给出的。</footer>
+<footer class="site-footer">参考解答供自测，具体要求以课堂讲解为准。　<a href="#exercises">返回页首</a></footer>
 <script src="assets/site.js?v=20261125"></script>
 </body>
 </html>

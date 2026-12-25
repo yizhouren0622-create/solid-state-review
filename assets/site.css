@@ -188,7 +188,7 @@ th { background: #f7f1e7; color: #5c4a32; }
 .tag.f { background: #2c5f8a; }
 .tag.c { background: #2f6b4f; }
 .tag.s { background: #87621f; }
-.opts { margin: 0.4em 0 0.6em; padding-left: 1.2em; }
+.opts { list-style: none; margin: 0.4em 0 0.6em; padding-left: 1.2em; }
 .reveal {
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -245,6 +245,15 @@ html:not([data-lang]) .bilingual > .zh {
 .math-inline math { font-size: 1.12em; }
 .math-display math { font-size: 1.22em; }
 
+.equation-parts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25em;
+}
+.math-inline mi[mathvariant="bold"], .math-display mi[mathvariant="bold"] { font-weight: bold; }
+
 @media (max-width: 860px) {
   .site-menu-btn { display: inline-block; }
   .site-links {
@@ -273,6 +282,10 @@ html:not([data-lang]) .bilingual > .zh {
   .question h3 { flex-wrap: wrap; }
   .table-scroll table { min-width: 34rem; }
 }
+@media (max-width: 360px) {
+  .math-display math { font-size: 1em; }
+  .reveal-body { padding-inline: 0.42em; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
@@ -295,4 +308,7 @@ html:not([data-lang]) .bilingual > .zh {
   .math-display { margin: 0.25em 0; overflow: visible; }
   .math-display math { font-size: 1.12em; }
   .cap { break-before: avoid; }
+  .figure img { max-height: 115mm; width: auto; }
+  .reveal-body p { orphans: 2; widows: 2; }
+  .reveal-body .math-display + .math-display { break-before: avoid; }
 }
