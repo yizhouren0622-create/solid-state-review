@@ -10,7 +10,7 @@
       if (lang === "zh" || lang === "en" || lang === "both") document.documentElement.dataset.lang = lang;
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="assets/site.css?v=20261125">
+  <link rel="stylesheet" href="assets/site.css?v=20261225">
 </head>
 <body>
 <header class="site-top" id="siteTop">
@@ -23,6 +23,7 @@
       <a href="ex-ch12.html" data-page="ex-ch12.html">第一二章习题</a>
       <a href="ex-ch4.html" data-page="ex-ch4.html">第四章习题</a>
       <a href="ex-ch5.html" data-page="ex-ch5.html">第五章习题</a>
+      <a href="ex-ch67.html" data-page="ex-ch67.html">第六七章习题</a>
     </nav>
   </div>
 </header>
@@ -39,8 +40,8 @@
     </div>
     <div class="exam-actions">
       <button type="button" data-print="questions">打印题目</button>
-      <button type="button" data-print="solutions">打印含已写解答</button>
-      <button type="button" data-close-reveals>收起解答</button>
+      <button type="button" data-print="solutions">打印题目和解答</button>
+      <button type="button" data-close-reveals>全部收起</button>
     </div>
 
     <section class="question" id="q1">
@@ -67,8 +68,13 @@
         <img src="assets/ex4-q3.png" alt="四种缺陷示意图，标为 A、B、C、D">
         <p class="cap">原习题页上的四幅图。</p>
       </div>
+      <details class="reveal"><summary>提示</summary><div class="reveal-body"><p>沿着每一行、每一列找缺失的格点，再找一个偏离正常行列的原子。两个特征要在同一幅图中出现。</p></div></details>
       <details class="reveal"><summary>参考答案</summary><div class="reveal-body">
-<div class="bilingual"><div class="en"><p class="lang-label">English</p><p><strong>B.</strong></p><ul><li>A is a vacant lattice site, the point-defect type associated with a Schottky defect. The drawing does not show an interstitial atom.</li><li>B is an extra atom between the regular sites, an interstitial. The slides define a Frenkel defect as the pair “vacancy + interstitial”. This drawing shows only the interstitial, not the vacancy left when the atom moved. Of the four drawings, only B is an interstitial, so the choice is B.</li><li>C has an extra column of atoms above the row. That is the half-plane of an edge dislocation, a line defect.</li><li>D is two grains of different orientation meeting each other. That is a grain boundary, a planar defect.</li></ul><p>Source: the Chapter 4 PDF definitions of a Frenkel defect, an edge dislocation and a grain boundary.</p></div><div class="zh"><p class="lang-label">中文</p><p><strong>B。</strong></p><ul><li>A 是格点空位，对应肖特基缺陷那一类点缺陷，图上没有填隙原子。</li><li>B 在完整格点之间多出一个原子，是填隙原子。课件把弗伦克尔缺陷定义成「空位 + 填隙原子」这一对；这张图只画出了填隙原子，没有同时画出它离开后留下的空位。四幅图里只有 B 表示填隙，所以选 B。</li><li>C 上方多出一列原子，是刃位错的半原子面，属于线缺陷。</li><li>D 是两侧取向不同的晶粒相接，属于晶界，是面缺陷。</li></ul><p>依据：第四章 PDF 对弗伦克尔缺陷、刃位错和晶界的定义。</p></div></div>
+        <div class="bilingual">
+          <div class="en" lang="en"><p class="lang-label">English</p><p><strong>A.</strong> Count from the upper left. The second site in row three is empty. A dot lies between rows two and three, between columns three and four. Together they form the vacancy–interstitial pair that defines a Frenkel defect.</p><p>The large central atom in B distorts the lattice but occupies a regular site. No vacancy–interstitial pair is visible there.</p></div>
+          <div class="zh"><p class="lang-label">中文</p><p><strong>选 A。</strong> 从左上角数，第三行第二列缺一个原子。再看第二、三行之间，第三、四列的间隙里多了一个原子。一个原子离开正常格点进入间隙，留下的空位和填隙原子组成一对弗伦克尔缺陷。</p><p>B 图中央的大原子占据正常格点，周围晶格发生畸变，图中看不到成对的空位和填隙原子。</p></div>
+        </div>
+        <p class="cap">第四章课件第 11 页的示意图用方框标出空位、箭头标出原子去向，可与 A 图逐点对照。</p>
       </div></details>
     </section>
 
